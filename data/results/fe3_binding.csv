@@ -1,0 +1,7 @@
+dot,variant,site,dE_rigid_kcal_mol,r_min_A,dE_relaxed_kcal_mol,status,Fe_nearest,electrons_from_dot
+C24H12,pristine,above central ring (cation-pi),7.1560934591238,3.1,3.5177323927357538,relaxed,C 3.49 Å,0.7554675924582678
+C24H12,pyridinic-N,N lone pair (sigma),-2.8157326380982415,2.6,-6.016035348953015,relaxed,N 2.51 Å,0.723304364254765
+C24H12,graphitic-2N,above graphitic N (pi),-40.42125376620541,3.1,-47.5142682038525,relaxed,N 3.24 Å,1.0263718969131743
+C54H18,pristine,above central ring (cation-pi),-3.8834915237064496,3.0,-7.373023544583525,relaxed,C 3.39 Å,0.899414788529274
+C54H18,pyridinic-N,N lone pair (sigma),-10.792746022265245,2.6,-14.773036030880654,relaxed,N 2.53 Å,0.9248283759794527
+C54H18,graphitic-2N,above graphitic N (pi),-22.82962940903726,4.5,-27.34061436656998,relaxed,N 4.66 Å,1.0014282918625232

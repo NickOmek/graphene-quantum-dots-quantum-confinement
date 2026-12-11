@@ -1,0 +1,15 @@
+name: gqd
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - tblite-python
+  - rdkit
+  - ase
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - jupyterlab
+  - ipykernel

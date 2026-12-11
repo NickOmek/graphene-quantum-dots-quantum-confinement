@@ -1,0 +1,8 @@
+tblite
+rdkit
+ase
+numpy
+scipy
+pandas
+matplotlib
+jupyterlab
