@@ -94,7 +94,9 @@ The cached structures in `data/structures/` make a rerun take a few minutes. To 
 
 ## Context
 
-This project is a computational starting point for my proposed master's research on carbon nanodots that both protect steel from corrosion and signal iron release by fluorescence. It connects to coursework in chemical sensors and nanodevices based on carbon allotropes, nanoscale materials modelling and solid-state physics.
+## Motivation
+
+Steel corrosion releases iron long before damage becomes visible. Carbon nanodots are attractive as corrosion inhibitors because they adsorb strongly on metal surfaces, and they are also fluorescent, with emission that is quenched by Fe³⁺. A single nanomaterial could therefore protect a surface and signal when it starts to fail. This project builds the quantum-mechanical foundation for that idea: how dot size sets the electronic structure, and which nitrogen sites capture iron.
 
 ## References
 
